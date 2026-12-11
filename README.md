@@ -6,3 +6,6 @@ Para este objetivo se usaron 3 datasets principalmente; [GBIF backbone](https://
 
 ## Replicabilidad
 Una vez descargados los datasets, primero hay que pasar los archivos de .tsv a .csv (a no ser que su instalación de Pentaho acepte archivos en formato .tsv), y luego habrá que ejecutar las transformaciones en orden. Finalmente, para el análisis de los datos, se usan archivos .ipynb.
+
+## Enlace a la presentación de canva
+Hemos hecho la presentación utilizando canva. Se puede acceder a ella mediante [el siguiente enlace](https://canva.link/44xzed364p4448e)
